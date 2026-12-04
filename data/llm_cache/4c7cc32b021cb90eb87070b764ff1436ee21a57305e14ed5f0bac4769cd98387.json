@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-ddf9c2c0963b4a278e95158083cb1e77", "function": {"name": "query_rna_structure_involvement", "arguments": "{\"structure_name\": \"sarcolemma\"}"}}]}, "prompt_eval_count": 872, "eval_count": 25}

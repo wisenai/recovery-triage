@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "tpsrjnh4t", "function": {"name": "round_pH", "arguments": "{\"decimals\":2,\"pH\":6.352182518}"}}]}, "prompt_eval_count": 1339, "eval_count": 27}

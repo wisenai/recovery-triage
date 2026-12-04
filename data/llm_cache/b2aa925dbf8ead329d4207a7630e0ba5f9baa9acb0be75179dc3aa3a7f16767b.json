@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_yDbXoCSkCzkzePw81uqdBetE", "function": {"name": "count_bonds_from_condensed", "arguments": "{\"condensed\": \"(CH3)2C=CH-CH2-CH(CH3)-CH2-CH=C(CH3)2\"}"}}]}, "prompt_eval_count": 2598, "eval_count": 41}

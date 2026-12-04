@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-70437ee15ac54c6b9da496232a4886b6", "function": {"name": "validate_percentages", "arguments": "{\"theoretical_pct\": 40}"}}]}, "prompt_eval_count": 1088, "eval_count": 32}

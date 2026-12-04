@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_h3Aa2FmmViYTh1CFK9npyZDr", "function": {"name": "estimate_optimal_dilution", "arguments": "{\"estimated_cod\": 200.0, \"target_do_depletion_range\": 2.0}"}}]}, "prompt_eval_count": 2406, "eval_count": 28}

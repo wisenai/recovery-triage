@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-e664da83791c4ed4a0f95cfd42a2ce62", "function": {"name": "check_methylation_sites", "arguments": "{\"strain\": \"DH5alpha\", \"target_sequences\": \"EcoRI,BamHI sites\"}"}}]}, "prompt_eval_count": 971, "eval_count": 38}

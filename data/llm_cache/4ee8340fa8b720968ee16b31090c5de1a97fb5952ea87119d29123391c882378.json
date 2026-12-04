@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-ab9760169a594ace9e960788b302e255", "function": {"name": "visualize_exon_skipping_mechanism", "arguments": "{\"deleted_exons\": [5, 6, 7], \"target_exon\": 8}"}}]}, "prompt_eval_count": 724, "eval_count": 43}

@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "f3js0na3w", "function": {"name": "calculate_minimum_resolvable_energy", "arguments": "{\"lifetime1\":1e-9,\"lifetime2\":1e-8}"}}]}, "prompt_eval_count": 1193, "eval_count": 31}

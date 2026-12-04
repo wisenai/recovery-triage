@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-4cf23a0236d947e6a49225130f491f04", "function": {"name": "calculate_operator_aa_dagger_expectation", "arguments": "{\"coefficients\": [1"}}]}, "prompt_eval_count": 962, "eval_count": 57}

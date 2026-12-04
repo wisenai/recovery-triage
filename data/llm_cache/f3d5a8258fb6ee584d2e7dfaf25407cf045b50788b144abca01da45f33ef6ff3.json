@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_cresgWdc8BWBC3MgKHbKwDhm", "function": {"name": "query_rna_structure_involvement", "arguments": "{\"structure_name\": \"spliceosome\"}"}}]}, "prompt_eval_count": 1104, "eval_count": 20}

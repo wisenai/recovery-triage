@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_j2J2yRqYGMD6VWXsLAfRfg99", "function": {"name": "calculate_dissolved_oxygen", "arguments": "{\"na2s2o3_volume\": 2.5, \"na2s2o3_concentration\": 0.1, \"sample_volume\": 200.0}"}}]}, "prompt_eval_count": 1799, "eval_count": 47}

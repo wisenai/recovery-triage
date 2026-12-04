@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-4b76e8d9f5de49c88046a82cbc2ee7fe", "function": {"name": "plot_mitochondrial_function_results", "arguments": "{\"assessment_results\": \"mitochondrial_function_plot.png\"}"}}]}, "prompt_eval_count": 1902, "eval_count": 39}

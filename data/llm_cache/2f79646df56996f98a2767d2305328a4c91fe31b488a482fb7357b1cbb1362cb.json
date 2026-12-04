@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_8uddBUk4a5evUnlPOf3r6mFZ", "function": {"name": "calculate_oxygen_depletion", "arguments": "{\"do_initial\": 8.1, \"do_final\": 5.6, \"blank_do_initial\": 8.0, \"blank_do_final\": 7.9}"}}]}, "prompt_eval_count": 2041, "eval_count": 48}

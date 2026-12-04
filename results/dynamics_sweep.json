@@ -1,0 +1,74 @@
+{
+  "trans=0.3,alt=0.3,switch=0.5": {
+    "loss": {
+      "native": 1.106,
+      "rules": 1.033,
+      "controller": 0.995,
+      "always_retry": 1.093
+    },
+    "best": "controller"
+  },
+  "trans=0.3,alt=0.3,switch=0.9": {
+    "loss": {
+      "native": 1.087,
+      "rules": 1.012,
+      "controller": 0.99,
+      "always_retry": 1.067
+    },
+    "best": "controller"
+  },
+  "trans=0.3,alt=0.7,switch=0.5": {
+    "loss": {
+      "native": 1.041,
+      "rules": 0.967,
+      "controller": 0.929,
+      "always_retry": 1.077
+    },
+    "best": "controller"
+  },
+  "trans=0.3,alt=0.7,switch=0.9": {
+    "loss": {
+      "native": 1.01,
+      "rules": 0.904,
+      "controller": 0.848,
+      "always_retry": 1.047
+    },
+    "best": "controller"
+  },
+  "trans=0.7,alt=0.3,switch=0.5": {
+    "loss": {
+      "native": 1.028,
+      "rules": 0.943,
+      "controller": 0.909,
+      "always_retry": 0.997
+    },
+    "best": "controller"
+  },
+  "trans=0.7,alt=0.3,switch=0.9": {
+    "loss": {
+      "native": 1.014,
+      "rules": 0.925,
+      "controller": 0.89,
+      "always_retry": 0.987
+    },
+    "best": "controller"
+  },
+  "trans=0.7,alt=0.7,switch=0.5": {
+    "loss": {
+      "native": 0.955,
+      "rules": 0.85,
+      "controller": 0.788,
+      "always_retry": 0.976
+    },
+    "best": "controller"
+  },
+  "trans=0.7,alt=0.7,switch=0.9": {
+    "loss": {
+      "native": 0.91,
+      "rules": 0.78,
+      "controller": 0.737,
+      "always_retry": 0.942
+    },
+    "best": "controller"
+  }
+}

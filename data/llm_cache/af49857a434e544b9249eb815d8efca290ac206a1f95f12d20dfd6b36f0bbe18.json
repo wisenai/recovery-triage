@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_ouc0DRLnopMfvoUZJ1zfxHdT", "function": {"name": "batch_calculate_bod5", "arguments": "{\"samples\": [[8.1, 5.6], [7.9, 7.8]], \"blank\": 7.9}"}}]}, "prompt_eval_count": 2241, "eval_count": 41}

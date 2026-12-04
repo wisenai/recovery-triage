@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-7e2e054b7f7e45ab9f14e8398e6da732", "function": {"name": "calculate_zeeman_energy", "arguments": "{\"magnetic_ratio\": 2.0023, \"m_quantum_number\": 0.5, \"chemical_shift\": 0}"}}]}, "prompt_eval_count": 1266, "eval_count": 58}

@@ -1,0 +1,458 @@
+{
+  "A": {
+    "default_agent (blind retry)": {
+      "success": 0.5266666666666666,
+      "success_ci": [
+        0.502,
+        0.5513333333333333
+      ],
+      "wasted_steps": 5.656,
+      "wasted_ci": [
+        5.443316666666667,
+        5.882033333333333
+      ],
+      "steps": 8.657333333333334,
+      "success_per_step": 0.06083474511011859,
+      "resolution_by_kind": {
+        "rate_limit": 0.9041095890410958,
+        "timeout": 0.9135593220338983,
+        "dead_service": 0.36387434554973824,
+        "malformed_output": 0.6601073345259392,
+        "missing_tool": 0.6510538641686182
+      },
+      "n_failures_per_ep": 1.646
+    },
+    "fixed_retry_cap (cap=2)": {
+      "success": 0.5873333333333334,
+      "success_ci": [
+        0.5613166666666667,
+        0.6126666666666667
+      ],
+      "wasted_steps": 5.0953333333333335,
+      "wasted_ci": [
+        4.895933333333334,
+        5.295333333333334
+      ],
+      "steps": 8.506666666666666,
+      "success_per_step": 0.06904388714733542,
+      "resolution_by_kind": {
+        "rate_limit": 0.972972972972973,
+        "timeout": 0.9648318042813455,
+        "dead_service": 0.37359550561797755,
+        "malformed_output": 0.6461824953445066,
+        "missing_tool": 0.6964285714285714
+      },
+      "n_failures_per_ep": 1.6753333333333333
+    },
+    "always_retry": {
+      "success": 0.5646666666666667,
+      "success_ci": [
+        0.5413,
+        0.59
+      ],
+      "wasted_steps": 6.284,
+      "wasted_ci": [
+        6.051266666666667,
+        6.5387
+      ],
+      "steps": 9.475333333333333,
+      "success_per_step": 0.05959333004995427,
+      "resolution_by_kind": {
+        "rate_limit": 0.9704251386321626,
+        "timeout": 0.9785604900459418,
+        "dead_service": 0.3848101265822785,
+        "malformed_output": 0.6455026455026455,
+        "missing_tool": 0.6865671641791045
+      },
+      "n_failures_per_ep": 1.7053333333333334
+    },
+    "always_switch": {
+      "success": 0.37133333333333335,
+      "success_ci": [
+        0.3466666666666667,
+        0.3940166666666667
+      ],
+      "wasted_steps": 3.514666666666667,
+      "wasted_ci": [
+        3.391983333333333,
+        3.662
+      ],
+      "steps": 5.607333333333333,
+      "success_per_step": 0.06622280347164428,
+      "resolution_by_kind": {
+        "rate_limit": 0.6,
+        "timeout": 0.5918003565062389,
+        "dead_service": 0.17049180327868851,
+        "missing_tool": 0.6676136363636364,
+        "malformed_output": 0.5954022988505747
+      },
+      "n_failures_per_ep": 1.382
+    },
+    "always_abort": {
+      "success": 0.09733333333333333,
+      "success_ci": [
+        0.08266666666666667,
+        0.11333333333333333
+      ],
+      "wasted_steps": 2.1046666666666667,
+      "wasted_ci": [
+        2.02065,
+        2.1773333333333333
+      ],
+      "steps": 2.6106666666666665,
+      "success_per_step": 0.0372829417773238,
+      "resolution_by_kind": {
+        "rate_limit": 0.0,
+        "timeout": 0.0,
+        "dead_service": 0.0,
+        "missing_tool": 0.0,
+        "malformed_output": 0.0
+      },
+      "n_failures_per_ep": 0.9026666666666666
+    },
+    "controller (ours)": {
+      "success": 0.6086666666666667,
+      "success_ci": [
+        0.5846666666666667,
+        0.6333333333333333
+      ],
+      "wasted_steps": 3.1773333333333333,
+      "wasted_ci": [
+        3.0519833333333333,
+        3.3053833333333333
+      ],
+      "steps": 6.715333333333334,
+      "success_per_step": 0.09063834011714485,
+      "resolution_by_kind": {
+        "rate_limit": 0.968,
+        "timeout": 0.9813953488372092,
+        "dead_service": 0.3977272727272727,
+        "missing_tool": 0.6933333333333334,
+        "malformed_output": 0.6190476190476191
+      },
+      "n_failures_per_ep": 1.662
+    },
+    "controller text_only": {
+      "success": 0.62,
+      "success_ci": [
+        0.5933166666666667,
+        0.6453333333333333
+      ],
+      "wasted_steps": 3.6733333333333333,
+      "wasted_ci": [
+        3.5132833333333333,
+        3.8300833333333335
+      ],
+      "steps": 7.274666666666667,
+      "success_per_step": 0.08522727272727272,
+      "resolution_by_kind": {
+        "rate_limit": 0.9961240310077519,
+        "timeout": 0.9923780487804879,
+        "dead_service": 0.37777777777777777,
+        "missing_tool": 0.7020785219399538,
+        "malformed_output": 0.6303571428571428
+      },
+      "n_failures_per_ep": 1.6833333333333333
+    },
+    "controller context_only": {
+      "success": 0.5986666666666667,
+      "success_ci": [
+        0.574,
+        0.626
+      ],
+      "wasted_steps": 4.1866666666666665,
+      "wasted_ci": [
+        4.00925,
+        4.360666666666667
+      ],
+      "steps": 7.67,
+      "success_per_step": 0.07805302042590179,
+      "resolution_by_kind": {
+        "rate_limit": 0.9248434237995825,
+        "timeout": 0.9384858044164038,
+        "dead_service": 0.4273972602739726,
+        "malformed_output": 0.6563636363636364,
+        "missing_tool": 0.7054794520547946
+      },
+      "n_failures_per_ep": 1.644
+    },
+    "oracle (upper bound)": {
+      "success": 0.6206666666666667,
+      "success_ci": [
+        0.5939833333333333,
+        0.6446666666666667
+      ],
+      "wasted_steps": 3.1046666666666667,
+      "wasted_ci": [
+        2.978666666666667,
+        3.239333333333333
+      ],
+      "steps": 6.730666666666667,
+      "success_per_step": 0.09221473851030111,
+      "resolution_by_kind": {
+        "rate_limit": 0.9903846153846154,
+        "timeout": 0.993798449612403,
+        "dead_service": 0.3951612903225806,
+        "missing_tool": 0.6989010989010989,
+        "malformed_output": 0.648936170212766
+      },
+      "n_failures_per_ep": 1.704
+    }
+  },
+  "B": {
+    "default_agent (blind retry)": {
+      "success": 0.5266666666666666,
+      "success_ci": [
+        0.502,
+        0.5513333333333333
+      ],
+      "wasted_steps": 5.656,
+      "wasted_ci": [
+        5.443316666666667,
+        5.882033333333333
+      ],
+      "steps": 8.657333333333334,
+      "success_per_step": 0.06083474511011859,
+      "resolution_by_kind": {
+        "rate_limit": 0.9041095890410958,
+        "timeout": 0.9135593220338983,
+        "dead_service": 0.36387434554973824,
+        "malformed_output": 0.6601073345259392,
+        "missing_tool": 0.6510538641686182
+      },
+      "n_failures_per_ep": 1.646
+    },
+    "fixed_retry_cap (cap=2)": {
+      "success": 0.5873333333333334,
+      "success_ci": [
+        0.5613166666666667,
+        0.6126666666666667
+      ],
+      "wasted_steps": 5.0953333333333335,
+      "wasted_ci": [
+        4.895933333333334,
+        5.295333333333334
+      ],
+      "steps": 8.506666666666666,
+      "success_per_step": 0.06904388714733542,
+      "resolution_by_kind": {
+        "rate_limit": 0.972972972972973,
+        "timeout": 0.9648318042813455,
+        "dead_service": 0.37359550561797755,
+        "malformed_output": 0.6461824953445066,
+        "missing_tool": 0.6964285714285714
+      },
+      "n_failures_per_ep": 1.6753333333333333
+    },
+    "always_retry": {
+      "success": 0.5646666666666667,
+      "success_ci": [
+        0.5413,
+        0.59
+      ],
+      "wasted_steps": 6.284,
+      "wasted_ci": [
+        6.051266666666667,
+        6.5387
+      ],
+      "steps": 9.475333333333333,
+      "success_per_step": 0.05959333004995427,
+      "resolution_by_kind": {
+        "rate_limit": 0.9704251386321626,
+        "timeout": 0.9785604900459418,
+        "dead_service": 0.3848101265822785,
+        "malformed_output": 0.6455026455026455,
+        "missing_tool": 0.6865671641791045
+      },
+      "n_failures_per_ep": 1.7053333333333334
+    },
+    "always_switch": {
+      "success": 0.37133333333333335,
+      "success_ci": [
+        0.3466666666666667,
+        0.3940166666666667
+      ],
+      "wasted_steps": 3.514666666666667,
+      "wasted_ci": [
+        3.391983333333333,
+        3.662
+      ],
+      "steps": 5.607333333333333,
+      "success_per_step": 0.06622280347164428,
+      "resolution_by_kind": {
+        "rate_limit": 0.6,
+        "timeout": 0.5918003565062389,
+        "dead_service": 0.17049180327868851,
+        "missing_tool": 0.6676136363636364,
+        "malformed_output": 0.5954022988505747
+      },
+      "n_failures_per_ep": 1.382
+    },
+    "always_abort": {
+      "success": 0.09733333333333333,
+      "success_ci": [
+        0.08266666666666667,
+        0.11333333333333333
+      ],
+      "wasted_steps": 2.1046666666666667,
+      "wasted_ci": [
+        2.02065,
+        2.1773333333333333
+      ],
+      "steps": 2.6106666666666665,
+      "success_per_step": 0.0372829417773238,
+      "resolution_by_kind": {
+        "rate_limit": 0.0,
+        "timeout": 0.0,
+        "dead_service": 0.0,
+        "missing_tool": 0.0,
+        "malformed_output": 0.0
+      },
+      "n_failures_per_ep": 0.9026666666666666
+    },
+    "controller (ours)": {
+      "success": 0.5926666666666667,
+      "success_ci": [
+        0.5679833333333333,
+        0.618
+      ],
+      "wasted_steps": 3.462666666666667,
+      "wasted_ci": [
+        3.32265,
+        3.6046833333333335
+      ],
+      "steps": 6.887333333333333,
+      "success_per_step": 0.08605168909108508,
+      "resolution_by_kind": {
+        "rate_limit": 0.9262295081967213,
+        "timeout": 0.9446153846153846,
+        "dead_service": 0.40173410404624277,
+        "malformed_output": 0.6454545454545455,
+        "missing_tool": 0.6975169300225733
+      },
+      "n_failures_per_ep": 1.6513333333333333
+    },
+    "controller text_only": {
+      "success": 0.5793333333333334,
+      "success_ci": [
+        0.5546666666666666,
+        0.6046833333333334
+      ],
+      "wasted_steps": 4.342,
+      "wasted_ci": [
+        4.168533333333333,
+        4.514783333333334
+      ],
+      "steps": 7.741333333333333,
+      "success_per_step": 0.07483637616259042,
+      "resolution_by_kind": {
+        "rate_limit": 0.9163424124513618,
+        "timeout": 0.9904306220095693,
+        "dead_service": 0.36768802228412256,
+        "malformed_output": 0.6286764705882353,
+        "missing_tool": 0.6742081447963801
+      },
+      "n_failures_per_ep": 1.6573333333333333
+    },
+    "controller context_only": {
+      "success": 0.5986666666666667,
+      "success_ci": [
+        0.574,
+        0.626
+      ],
+      "wasted_steps": 4.1866666666666665,
+      "wasted_ci": [
+        4.00925,
+        4.360666666666667
+      ],
+      "steps": 7.67,
+      "success_per_step": 0.07805302042590179,
+      "resolution_by_kind": {
+        "rate_limit": 0.9248434237995825,
+        "timeout": 0.9384858044164038,
+        "dead_service": 0.4273972602739726,
+        "malformed_output": 0.6563636363636364,
+        "missing_tool": 0.7054794520547946
+      },
+      "n_failures_per_ep": 1.644
+    },
+    "oracle (upper bound)": {
+      "success": 0.6206666666666667,
+      "success_ci": [
+        0.5939833333333333,
+        0.6446666666666667
+      ],
+      "wasted_steps": 3.1046666666666667,
+      "wasted_ci": [
+        2.978666666666667,
+        3.239333333333333
+      ],
+      "steps": 6.730666666666667,
+      "success_per_step": 0.09221473851030111,
+      "resolution_by_kind": {
+        "rate_limit": 0.9903846153846154,
+        "timeout": 0.993798449612403,
+        "dead_service": 0.3951612903225806,
+        "missing_tool": 0.6989010989010989,
+        "malformed_output": 0.648936170212766
+      },
+      "n_failures_per_ep": 1.704
+    },
+    "controller retrained_on_B": {
+      "success": 0.5933333333333334,
+      "success_ci": [
+        0.5673333333333334,
+        0.618
+      ],
+      "wasted_steps": 3.204,
+      "wasted_ci": [
+        3.0653333333333332,
+        3.33005
+      ],
+      "steps": 6.654,
+      "success_per_step": 0.08916942190161306,
+      "resolution_by_kind": {
+        "rate_limit": 0.9642857142857143,
+        "timeout": 0.9675425038639877,
+        "dead_service": 0.372972972972973,
+        "missing_tool": 0.6863636363636364,
+        "malformed_output": 0.648506151142355
+      },
+      "n_failures_per_ep": 1.6866666666666668
+    }
+  },
+  "classifier_accuracy": {
+    "full": {
+      "A_heldout": 0.8125,
+      "B_transfer": 0.595
+    },
+    "text_only": {
+      "A_heldout": 0.66625,
+      "B_transfer": 0.615
+    },
+    "context_only": {
+      "A_heldout": 0.49625,
+      "B_transfer": 0.50375
+    },
+    "full_trained_on_B": {
+      "B_heldout": 0.81125
+    }
+  },
+  "config": {
+    "n_train": 3000,
+    "n_episodes": 1500,
+    "seed": 7,
+    "p_fail": 0.35,
+    "retry_success": {
+      "transient": 0.7,
+      "structural": 0.02,
+      "fatal": 0.02
+    },
+    "switch_success": {
+      "transient": 0.85,
+      "structural": 0.9,
+      "fatal": 0.2
+    },
+    "p_alt": 0.7
+  }
+}

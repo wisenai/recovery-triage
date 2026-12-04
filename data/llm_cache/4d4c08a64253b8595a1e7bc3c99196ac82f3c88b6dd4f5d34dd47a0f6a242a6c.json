@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-7a54a964f90348af943ffe88808aaea7", "function": {"name": "calculate_diamond_bond_angles", "arguments": "{}"}}]}, "prompt_eval_count": 369, "eval_count": 20}

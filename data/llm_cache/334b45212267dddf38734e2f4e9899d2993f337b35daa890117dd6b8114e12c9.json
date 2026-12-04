@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_BEDAPVYQPGsYIQYfzI7pBin9", "function": {"name": "calculate_mutation_effect_score", "arguments": "{\"original\": \"H\", \"mutant\": \"A\"}"}}]}, "prompt_eval_count": 1299, "eval_count": 24}

@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-8bb5966df5c44fe4b296d3e273425c77", "function": {"name": "analyze_two_spin_system", "arguments": "{\"magnetic_1\": 0, \"chemical_shift_2\": 0, \"distance\": 3.2}"}}]}, "prompt_eval_count": 1220, "eval_count": 51}

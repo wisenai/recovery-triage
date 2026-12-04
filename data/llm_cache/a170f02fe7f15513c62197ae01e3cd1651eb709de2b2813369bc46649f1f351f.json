@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-a3c3d47b4a0c974d", "function": {"name": "compute_enthalpy_of_formation", "arguments": "{\"atomization_energy\": 16796, \"bond_energy_sum_value\": 13778}"}}]}, "prompt_eval_count": 3930, "eval_count": 35}

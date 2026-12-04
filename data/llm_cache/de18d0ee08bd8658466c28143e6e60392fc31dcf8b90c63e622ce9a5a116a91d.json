@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-04c4a3bdcc79452db658501ece8c5b33", "function": {"name": "parse_superposition_state", "arguments": "{\"coefficients\": [1"}}]}, "prompt_eval_count": 1116, "eval_count": 66}

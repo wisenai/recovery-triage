@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_FwgDp63N2YKzOMU14SNqBzGj", "function": {"name": "horwitz_trumpet", "arguments": "{\"concentration\": 0.1, \"plateau_level\": 0.02}"}}]}, "prompt_eval_count": 1096, "eval_count": 30}

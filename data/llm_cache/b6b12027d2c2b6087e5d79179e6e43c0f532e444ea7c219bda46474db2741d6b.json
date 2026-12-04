@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_m2gsvxJ1yaQ9jCLecAzYQf6q", "function": {"name": "scan_energy_differences", "arguments": "{\"lifetime1\": 1e-09, \"lifetime2\": 1e-08, \"energy_range_eV\": [1e-07, 1e-06, 1e-05]}"}}]}, "prompt_eval_count": 1938, "eval_count": 54}

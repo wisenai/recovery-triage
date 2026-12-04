@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-5d91f4d96df34f0dbc72f2603cec3fcf", "function": {"name": "calculate_spin_states", "arguments": "{\"spin_quantum_number\": 0."}}]}, "prompt_eval_count": 898, "eval_count": 26}

@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-8106b2d2a2ed46d0a0a0469833a79414", "function": {"name": "analyze_active_site_composition", "arguments": "{\"residues\": \"H34T48S62G128\", \"positions\": [34, 48, 62, 128]}"}}]}, "prompt_eval_count": 785, "eval_count": 58}

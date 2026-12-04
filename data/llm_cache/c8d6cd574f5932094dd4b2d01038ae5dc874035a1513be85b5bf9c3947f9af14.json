@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-5b1a870802ef49bcad76803235c3a353", "function": {"name": "query_rna_structure_involvement", "arguments": "{\"structure_name\": \"central_exon_5\"}"}}]}, "prompt_eval_count": 916, "eval_count": 30}

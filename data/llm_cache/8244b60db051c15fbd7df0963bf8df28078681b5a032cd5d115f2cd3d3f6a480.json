@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-635b13b7f537471bad82afed23aed084", "function": {"name": "calculate_mutation_effect_score", "arguments": "{\"mutant\": \"H34A\", \"original\": \"HTSG\"}"}}]}, "prompt_eval_count": 1130, "eval_count": 30}

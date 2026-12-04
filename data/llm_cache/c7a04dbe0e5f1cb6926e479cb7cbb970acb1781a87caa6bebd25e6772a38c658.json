@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-befd764ef660409a9d5d83f7e021dfc5", "function": {"name": "query_rna_structure_involvement", "arguments": "{\"structure_name\": \"cytoskeleton\"}"}}]}, "prompt_eval_count": 924, "eval_count": 25}

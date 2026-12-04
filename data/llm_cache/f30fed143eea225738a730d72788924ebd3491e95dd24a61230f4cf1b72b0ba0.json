@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-464dd0889747472581c78f2233546dfe", "function": {"name": "analyze_dmd_mutation_therapy", "arguments": "{\"deleted_exons\": [5, 6, 7], \"target_skip_exon\": 8}"}}]}, "prompt_eval_count": 830, "eval_count": 42}

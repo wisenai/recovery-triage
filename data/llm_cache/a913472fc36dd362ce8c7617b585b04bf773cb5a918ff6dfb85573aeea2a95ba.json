@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_e4cBpiR8rudAc3dR4fFX5GAq", "function": {"name": "check_methylation_sites", "arguments": "{\"strain\": \"DH5alpha\", \"target_sequences\": \"plasmid DNA construct\"}"}}]}, "prompt_eval_count": 1401, "eval_count": 30}

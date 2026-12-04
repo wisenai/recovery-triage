@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-1beb385ba6ec42a9863f21c991a2a277", "function": {"name": "identify_non_involved_structures", "arguments": "{}"}}]}, "prompt_eval_count": 614, "eval_count": 20}

@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-8f50e69fb4644a0d", "function": {"name": "calculate_hamiltonian_expectation", "arguments": "{\"coefficients\": ["}}]}, "prompt_eval_count": 933, "eval_count": 70}

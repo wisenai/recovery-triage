@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "chatcmpl-tool-637f68624ccf41838b8aaf397bcb0d62", "function": {"name": "henderson_hasselbalch", "arguments": "{\"pKa\": 0.4}"}}]}, "prompt_eval_count": 1456, "eval_count": 41}

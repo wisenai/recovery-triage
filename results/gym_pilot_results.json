@@ -1,0 +1,283 @@
+{
+  "tasks": 20,
+  "reps": 40,
+  "paladin_category_map": {
+    "timeout": "Invalid Tool Invocation (408/timeout)",
+    "rate_limit": "Partial Execution (429/quota)",
+    "malformed_output": "Output Hallucination",
+    "missing_tool": "Tool Hallucination",
+    "dead_service": "Tool Hallucination (dead dependency)"
+  },
+  "results": {
+    "default_agent (blind retry)": {
+      "success": 0.52875,
+      "success_ci": [
+        0.49496875,
+        0.56625
+      ],
+      "wasted_steps": 5.94875,
+      "wasted_ci": [
+        5.61746875,
+        6.28875
+      ],
+      "steps": 8.64125,
+      "success_per_step": 0.06118906408216404,
+      "resolution_by_kind": {
+        "malformed_output": 0.6466165413533834,
+        "timeout": 0.903485254691689,
+        "rate_limit": 0.9081967213114754,
+        "missing_tool": 0.6465116279069767,
+        "dead_service": 0.36082474226804123
+      },
+      "ERR": 0.1683,
+      "ERR_ci": [
+        0.11405937500000002,
+        0.21969687499999993
+      ],
+      "ES": 0.2813
+    },
+    "fixed_retry_cap (cap=2)": {
+      "success": 0.575,
+      "success_ci": [
+        0.54125,
+        0.61
+      ],
+      "wasted_steps": 5.77875,
+      "wasted_ci": [
+        5.4474374999999995,
+        6.1500312500000005
+      ],
+      "steps": 8.91,
+      "success_per_step": 0.06453423120089787,
+      "resolution_by_kind": {
+        "malformed_output": 0.6666666666666666,
+        "timeout": 0.9597989949748744,
+        "dead_service": 0.3951219512195122,
+        "missing_tool": 0.68,
+        "rate_limit": 0.9657320872274143
+      },
+      "ERR": 0.1355,
+      "ERR_ci": [
+        0.104425,
+        0.16799999999999998
+      ],
+      "ES": 0.3015
+    },
+    "always_retry": {
+      "success": 0.52625,
+      "success_ci": [
+        0.49,
+        0.55625
+      ],
+      "wasted_steps": 7.075,
+      "wasted_ci": [
+        6.70125,
+        7.46753125
+      ],
+      "steps": 9.82125,
+      "success_per_step": 0.05358279241440753,
+      "resolution_by_kind": {
+        "malformed_output": 0.6498422712933754,
+        "timeout": 0.9597989949748744,
+        "missing_tool": 0.6425531914893617,
+        "dead_service": 0.44549763033175355,
+        "rate_limit": 0.9746835443037974
+      },
+      "ERR": 0.2298,
+      "ERR_ci": [
+        0.16524062500000009,
+        0.29674999999999996
+      ],
+      "ES": 0.2631
+    },
+    "always_switch": {
+      "success": 0.39375,
+      "success_ci": [
+        0.35875,
+        0.42875
+      ],
+      "wasted_steps": 3.74375,
+      "wasted_ci": [
+        3.5299375,
+        3.98628125
+      ],
+      "steps": 5.765,
+      "success_per_step": 0.06830008673026887,
+      "resolution_by_kind": {
+        "malformed_output": 0.7007874015748031,
+        "timeout": 0.6077170418006431,
+        "missing_tool": 0.6631016042780749,
+        "rate_limit": 0.6196581196581197,
+        "dead_service": 0.1509433962264151
+      },
+      "ERR": 0.1595,
+      "ERR_ci": [
+        0.11280468750000006,
+        0.20162500000000003
+      ],
+      "ES": 0.2481
+    },
+    "always_abort": {
+      "success": 0.115,
+      "success_ci": [
+        0.0925,
+        0.13625
+      ],
+      "wasted_steps": 2.0825,
+      "wasted_ci": [
+        1.96625,
+        2.18875
+      ],
+      "steps": 2.475,
+      "success_per_step": 0.046464646464646465,
+      "resolution_by_kind": {
+        "malformed_output": 0.0,
+        "timeout": 0.0,
+        "missing_tool": 0.0,
+        "rate_limit": 0.0,
+        "dead_service": 0.0
+      },
+      "ERR": 0.2738,
+      "ERR_ci": [
+        0.17280468749999997,
+        0.3616296875000001
+      ],
+      "ES": 0.0919
+    },
+    "random_action (same caps)": {
+      "success": 0.29,
+      "success_ci": [
+        0.26,
+        0.32003125
+      ],
+      "wasted_steps": 3.24875,
+      "wasted_ci": [
+        3.0325,
+        3.45753125
+      ],
+      "steps": 4.52875,
+      "success_per_step": 0.06403532983715153,
+      "resolution_by_kind": {
+        "malformed_output": 0.3870967741935484,
+        "timeout": 0.484,
+        "missing_tool": 0.35947712418300654,
+        "rate_limit": 0.5025380710659898,
+        "dead_service": 0.15384615384615385
+      },
+      "ERR": 0.2014,
+      "ERR_ci": [
+        0.13949843750000004,
+        0.25606718749999996
+      ],
+      "ES": 0.1985
+    },
+    "paladin_retrieval (frozen)": {
+      "success": 0.58625,
+      "success_ci": [
+        0.5525,
+        0.62
+      ],
+      "wasted_steps": 4.92125,
+      "wasted_ci": [
+        4.599937499999999,
+        5.26378125
+      ],
+      "steps": 8.11125,
+      "success_per_step": 0.07227615965480043,
+      "resolution_by_kind": {
+        "malformed_output": 0.7005988023952096,
+        "timeout": 0.9572192513368984,
+        "dead_service": 0.4057971014492754,
+        "rate_limit": 0.9480968858131488,
+        "missing_tool": 0.7066666666666667
+      },
+      "ERR": 0.0843,
+      "ERR_ci": [
+        0.040185937500000025,
+        0.1283906249999999
+      ],
+      "ES": 0.3211
+    },
+    "rule_orchestrator (2606.01416)": {
+      "success": 0.585,
+      "success_ci": [
+        0.5487187499999999,
+        0.61625
+      ],
+      "wasted_steps": 4.55375,
+      "wasted_ci": [
+        4.25990625,
+        4.8364375
+      ],
+      "steps": 7.705,
+      "success_per_step": 0.07592472420506165,
+      "resolution_by_kind": {
+        "malformed_output": 0.6730769230769231,
+        "timeout": 0.9368131868131868,
+        "missing_tool": 0.6936936936936937,
+        "dead_service": 0.398989898989899,
+        "rate_limit": 0.9664429530201343
+      },
+      "ERR": 0.0653,
+      "ERR_ci": [
+        0.02949687500000001,
+        0.10194218749999999
+      ],
+      "ES": 0.3278
+    },
+    "controller (zero-shot)": {
+      "success": 0.56875,
+      "success_ci": [
+        0.53375,
+        0.60253125
+      ],
+      "wasted_steps": 3.62125,
+      "wasted_ci": [
+        3.37621875,
+        3.85253125
+      ],
+      "steps": 6.7575,
+      "success_per_step": 0.08416574176840548,
+      "resolution_by_kind": {
+        "malformed_output": 0.6773049645390071,
+        "timeout": 0.8808290155440415,
+        "rate_limit": 0.9315068493150684,
+        "missing_tool": 0.6995515695067265,
+        "dead_service": 0.3617021276595745
+      },
+      "ERR": 0.0341,
+      "ERR_ci": [
+        -0.0011296874999999927,
+        0.0691890625
+      ],
+      "ES": 0.3369
+    },
+    "oracle (upper bound)": {
+      "success": 0.6225,
+      "success_ci": [
+        0.58875,
+        0.65625
+      ],
+      "wasted_steps": 3.705,
+      "wasted_ci": [
+        3.43240625,
+        3.9689375
+      ],
+      "steps": 7.15,
+      "success_per_step": 0.08706293706293707,
+      "resolution_by_kind": {
+        "malformed_output": 0.6943521594684385,
+        "timeout": 0.9847715736040609,
+        "rate_limit": 0.990625,
+        "missing_tool": 0.6791666666666667,
+        "dead_service": 0.3776595744680851
+      },
+      "ERR": 0.0,
+      "ERR_ci": [
+        0.0,
+        0.0
+      ],
+      "ES": 0.3602
+    }
+  }
+}

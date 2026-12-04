@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_6hRS6rw5GMdVeXxHVNXYQzon", "function": {"name": "parse_element_counts_from_condensed", "arguments": "{\"condensed\": \"(CH3)2C=CH-CH2-CH(CH3)-CH2-CH=C(CH3)2\"}"}}]}, "prompt_eval_count": 2485, "eval_count": 42}

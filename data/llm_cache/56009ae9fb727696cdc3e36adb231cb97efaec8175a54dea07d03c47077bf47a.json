@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_gzmshyy2azojvaee73rvvp15", "function": {"name": "find_isotope_cluster", "arguments": "{\"peak_mz\":[100,102,104],\"peak_intensity\":[50,30,10],\"base_mz\":100,\"mass_tolerance\":0}"}}]}, "prompt_eval_count": 670, "eval_count": 61}

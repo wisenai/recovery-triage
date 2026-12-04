@@ -1,0 +1,1 @@
+{"message": {"role": "assistant", "content": null, "refusal": null, "reasoning": null, "tool_calls": [{"type": "function", "index": 0, "id": "call_1DaqGvepqy2KVc9fAiipW1hS", "function": {"name": "analyze_plasmid_replacement_strategy", "arguments": "{\"source_plasmid\": \"pUC18\", \"target_plasmid\": \"pACYC184\"}"}}]}, "prompt_eval_count": 906, "eval_count": 36}
